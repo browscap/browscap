@@ -1179,6 +1179,15 @@
     "lite": false,
     "standard": true
   },
+  "jeeves browser": {
+    "type": "browser",
+    "properties": {
+      "Browser": "Jeeves Browser",
+      "Browser_Maker": "Jeeves Browser"
+    },
+    "lite": false,
+    "standard": true
+  },
   "jig browser web": {
     "type": "browser",
     "properties": {
