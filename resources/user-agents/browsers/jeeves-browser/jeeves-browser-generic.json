@@ -1,0 +1,47 @@
+{
+  "division": "Jeeves Browser Generic",
+  "sortIndex": 921,
+  "lite": false,
+  "standard": true,
+  "userAgents": [
+    {
+      "userAgent": "Jeeves Browser Generic for Android",
+      "browser": "jeeves browser",
+      "platform": "Android",
+      "engine": "Blink",
+      "device": "general Mobile Phone (Touch)",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "Jeeves Browser"
+      },
+      "children": [
+        {
+          "match": "Mozilla/5.0 (Linux; Android*) applewebkit* (*khtml*like*gecko*) Chrome/* Mobile Safari/* JeevesBrowser/*",
+          "platforms": [
+            "Android"
+          ]
+        }
+      ]
+    },
+    {
+      "userAgent": "Jeeves Browser Generic Desktop Mode",
+      "browser": "jeeves browser",
+      "platform": "Linux",
+      "engine": "Blink",
+      "device": "general Desktop",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "Jeeves Browser",
+        "Browser_Modus": "Desktop Mode"
+      },
+      "children": [
+        {
+          "match": "Mozilla/5.0 (X11; Linux x86_64) applewebkit* (*khtml*like*gecko*) Chrome/* Safari/* JeevesBrowser/*",
+          "platforms": [
+            "Linux"
+          ]
+        }
+      ]
+    }
+  ]
+}
