@@ -1,0 +1,24 @@
+{
+  "division": "Parsebot",
+  "sortIndex": 170,
+  "lite": false,
+  "standard": true,
+  "userAgents": [
+    {
+      "userAgent": "Parsebot",
+      "browser": "parsebot",
+      "properties": {
+        "Parent": "DefaultProperties",
+        "Comment": "Parsebot"
+      },
+      "children": [
+        {
+          "match": "Parsebot/1.0 (+https://parseapi.com/bot; hello@parseapi.com)",
+          "properties": {
+            "Version": "1.0"
+          }
+        }
+      ]
+    }
+  ]
+}
