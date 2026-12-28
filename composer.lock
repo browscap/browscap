@@ -2598,16 +2598,16 @@
         },
         {
             "name": "matthiasmullie/scrapbook",
-            "version": "1.5.5",
+            "version": "1.6.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/matthiasmullie/scrapbook.git",
-                "reference": "7a7ee03e33e138f8b7cf715e52120218cfe17dad"
+                "reference": "756382cf5f8f69d72b7c68ed2503710e00e42d34"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/matthiasmullie/scrapbook/zipball/7a7ee03e33e138f8b7cf715e52120218cfe17dad",
-                "reference": "7a7ee03e33e138f8b7cf715e52120218cfe17dad",
+                "url": "https://api.github.com/repos/matthiasmullie/scrapbook/zipball/756382cf5f8f69d72b7c68ed2503710e00e42d34",
+                "reference": "756382cf5f8f69d72b7c68ed2503710e00e42d34",
                 "shasum": ""
             },
             "require": {
@@ -2651,11 +2651,12 @@
                     "role": "Developer"
                 }
             ],
-            "description": "Scrapbook is a PHP cache library, with adapters for e.g. Memcached, Redis, Couchbase, APCu, SQL and additional capabilities (e.g. transactions, stampede protection) built on top.",
-            "homepage": "https://scrapbook.cash",
+            "description": "Scrapbook gives you one simple, familiar interface for Memcached, Redis, APCu, SQL databases, the filesystem and more. Write your caching code once, switch backends whenever you like, and stack on extras like transactions or stampede protection.",
+            "homepage": "https://www.scrapbook.cash",
             "keywords": [
                 "Buffer",
                 "Flysystem",
+                "PSR Cache",
                 "apc",
                 "buffered",
                 "cache",
@@ -2664,19 +2665,26 @@
                 "couchbase",
                 "filesystem",
                 "key",
+                "mariadb",
                 "memcached",
                 "mitigation",
                 "mysql",
+                "postgres",
                 "postgresql",
                 "protection",
+                "psr simple cache",
+                "psr simple-cache",
+                "psr simplecache",
                 "psr-16",
                 "psr-6",
                 "psr-cache",
                 "psr-simple-cache",
                 "redis",
+                "request coalescing",
                 "rollback",
                 "sql",
                 "sqlite",
+                "stale-while-revalidate",
                 "stampede",
                 "store",
                 "transaction",
@@ -2685,7 +2693,7 @@
             ],
             "support": {
                 "issues": "https://github.com/matthiasmullie/scrapbook/issues",
-                "source": "https://github.com/matthiasmullie/scrapbook/tree/1.5.5"
+                "source": "https://github.com/matthiasmullie/scrapbook/tree/1.6.0"
             },
             "funding": [
                 {
@@ -2693,7 +2701,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-03T11:44:52+00:00"
+            "time": "2026-12-23T23:13:40+00:00"
         },
         {
             "name": "mikey179/vfsstream",
