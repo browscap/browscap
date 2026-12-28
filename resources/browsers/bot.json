@@ -9998,6 +9998,15 @@
     "lite": false,
     "standard": true
   },
+  "parsebot": {
+    "type": "bot",
+    "properties": {
+      "Browser": "Parsebot",
+      "Browser_Maker": "ParseAPI"
+    },
+    "lite": false,
+    "standard": true
+  },
   "patwebbot": {
     "type": "bot",
     "properties": {
